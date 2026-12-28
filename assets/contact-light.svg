@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="372" viewBox="0 0 1200 372" role="img" aria-label="Travaillons ensemble — écrivez-moi à webdevorpheus@gmail.com ou sur Discord : nationalstaat.">
+<title>Travaillons ensemble — webdevorpheus@gmail.com · Discord nationalstaat</title>
+<defs>
+  <radialGradient id="ctGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#D97757" stop-opacity="0.24"/><stop offset="1" stop-color="#D97757" stop-opacity="0"/></radialGradient>
+  <filter id="ctGrain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="11" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.9 0"/></filter>
+</defs>
+<style><![CDATA[
+.a{transform-box:fill-box;transform-origin:50% 50%}
+.fadeUp{animation:fadeUp .85s cubic-bezier(.2,.75,.2,1) both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.spinStamp{animation:spin 28s linear infinite}
+.spinOrbit{animation:spin 16s linear infinite}
+.spinOrbitRev{animation:spinRev 24s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinRev{to{transform:rotate(-360deg)}}
+.breathe{animation:breathe 5.5s ease-in-out infinite alternate}
+@keyframes breathe{from{transform:scale(.92) rotate(-6deg)}to{transform:scale(1.05) rotate(6deg)}}
+.pulse{animation:pulse 2.6s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.55}70%,100%{transform:scale(3.1);opacity:0}}
+.nudge{animation:nudge .95s ease-in-out infinite alternate}
+@keyframes nudge{from{transform:translate(0,0)}to{transform:translate(3px,-3px)}}
+@media (prefers-reduced-motion: reduce){.a{animation:none!important}}]]></style>
+
+<rect x="0.5" y="0.5" width="1199" height="371" rx="32" fill="#1F1E1D"/>
+<circle cx="1046" cy="186" r="290" fill="url(#ctGlow)"/>
+
+<!-- copy -->
+<g class="a fadeUp" style="animation-delay:.05s">
+  <g transform="translate(73 82) scale(.5)"><g stroke="#E08A6C" stroke-width="5.2" stroke-linecap="round" fill="none"><line x1="0.47" y1="-4.48" x2="1.51" y2="-14.32"/><line x1="3.17" y1="-4.37" x2="8.82" y2="-12.14"/><line x1="3.56" y1="-1.59" x2="11.78" y2="-5.25"/><line x1="4.92" y1="0.52" x2="14.62" y2="1.54"/><line x1="3.4" y1="2.47" x2="10.92" y2="7.94"/><line x1="2.2" y1="4.93" x2="6.1" y2="13.7"/><line x1="-0.41" y1="3.88" x2="-1.38" y2="13.13"/><line x1="-2.91" y1="4" x2="-8.64" y2="11.89"/><line x1="-4.11" y1="1.83" x2="-12.61" y2="5.61"/><line x1="-5.37" y1="-0.56" x2="-14.92" y2="-1.57"/><line x1="-3.16" y1="-2.29" x2="-10.44" y2="-7.58"/><line x1="-1.95" y1="-4.39" x2="-5.8" y2="-13.02"/></g></g>
+  <text x="94" y="87" font-family="Consolas, 'SF Mono', ui-monospace, 'Cascadia Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12.5" font-weight="700" fill="#E08A6C" letter-spacing="2.4">TRAVAILLONS ENSEMBLE</text>
+</g>
+<g class="a fadeUp" style="animation-delay:.12s">
+  <text x="60" y="172" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif" font-size="68" font-weight="700" fill="#FAF9F5" letter-spacing="-1.6">Un projet en tête ?</text>
+  <text x="64" y="218" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="#B9B2A5">Écrivez-moi : je réponds vite, et on voit ensemble si je peux vous aider.</text>
+</g>
+<g class="a fadeUp" style="animation-delay:.2s">
+  
+  <rect x="64" y="275" width="319" height="54" rx="27" fill="#D97757"/>
+  <circle cx="88" cy="302" r="4" fill="#FAF9F5"/>
+  <text x="104" y="307.4" font-family="Consolas, 'SF Mono', ui-monospace, 'Cascadia Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="15.5" font-weight="700" fill="#FAF9F5" letter-spacing="0.3">webdevorpheus@gmail.com</text>
+  <g transform="translate(334.68 294)"><g class="a nudge"><path d="M 1 14 L 14.5 0.5 M 4.5 0.5 H 14.5 V 10.5" fill="none" stroke="#FAF9F5" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <rect x="395" y="275" width="239" height="54" rx="27" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.2)"/>
+  <circle cx="419" cy="302" r="4" fill="#E08A6C"/>
+  <text x="433" y="307.3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#B9B2A5">Discord  <tspan font-family="Consolas, 'SF Mono', ui-monospace, 'Cascadia Mono', Menlo, 'DejaVu Sans Mono', monospace" font-weight="700" fill="#FAF9F5">nationalstaat</tspan></text>
+</g>
+
+<!-- micro footer -->
+<g class="a fadeUp" style="animation-delay:.28s">
+  <text x="66" y="350" font-family="Consolas, 'SF Mono', ui-monospace, 'Cascadia Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="700" fill="#B9B2A5" letter-spacing="2" opacity="0.85">ORPHEUS.WEB</text>
+  <line x1="184" y1="346.5" x2="206" y2="346.5" stroke="#B9B2A5" stroke-opacity=".6"/>
+  <text x="216" y="350" font-family="Consolas, 'SF Mono', ui-monospace, 'Cascadia Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="400" fill="#B9B2A5" letter-spacing="1.2" opacity="0.85">web, bureau, terminal — local-first</text>
+</g>
+
+<!-- stamp -->
+
+  <circle cx="1010" cy="186" r="138" fill="none" stroke="#FAF9F5" stroke-opacity="0.16" stroke-width="1"/><circle cx="1010" cy="186" r="162" fill="none" stroke="#FAF9F5" stroke-opacity="0.1" stroke-width="1" stroke-dasharray="1.5 9" stroke-linecap="round"/>
+  <g transform="translate(1010 186)"><g class="a spinOrbit"><circle cx="162" cy="0" r="5.5" fill="#D97757"/><circle cx="162" cy="0" r="12" fill="none" stroke="#D97757" stroke-opacity=".4"/></g></g>
+  <g transform="translate(1010 186)"><g class="a spinOrbitRev"><circle cx="138" cy="0" r="3.2" fill="#E08A6C"/></g></g>
+  <g class="a spinStamp">
+    <defs><path id="ctStampPath" d="M 917 186 a 93 93 0 1 1 186 0 a 93 93 0 1 1 -186 0"/></defs>
+    <text x="0" y="0" font-family="Consolas, 'SF Mono', ui-monospace, 'Cascadia Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10.2" font-weight="700" fill="#E08A6C" letter-spacing="6.97"><textPath href="#ctStampPath" startOffset="0">OUVERT AUX PROJETS · FREELANCE · OPEN SOURCE · </textPath></text>
+  </g>
+  <circle cx="1010" cy="186" r="64" fill="#D97757"/>
+  <g transform="translate(1010 186)">
+    <g class="a breathe"><g stroke="#1F1E1D" stroke-width="6.2" stroke-linecap="round" fill="none"><line x1="1.07" y1="-10.14" x2="3.41" y2="-32.46"/><line x1="7.19" y1="-9.9" x2="19.98" y2="-27.51"/><line x1="8.08" y1="-3.6" x2="26.71" y2="-11.89"/><line x1="11.16" y1="1.17" x2="33.14" y2="3.48"/><line x1="7.7" y1="5.6" x2="24.76" y2="17.99"/><line x1="4.98" y1="11.18" x2="13.83" y2="31.06"/><line x1="-0.92" y1="8.79" x2="-3.13" y2="29.76"/><line x1="-6.59" y1="9.08" x2="-19.59" y2="26.96"/><line x1="-9.32" y1="4.15" x2="-28.58" y2="12.72"/><line x1="-12.17" y1="-1.28" x2="-33.81" y2="-3.55"/><line x1="-7.15" y1="-5.2" x2="-23.66" y2="-17.19"/><line x1="-4.43" y1="-9.94" x2="-13.14" y2="-29.51"/></g></g>
+  </g>
+
+<rect x="0" y="0" width="1200" height="372" rx="32" filter="url(#ctGrain)" opacity="0.08"/>
+</svg>
