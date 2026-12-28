@@ -1,52 +1,44 @@
+<a href="https://nationalstaat.github.io/Portfolio-2026/"><img src="assets/hero.svg" width="100%" alt="Orpheus · @nationalstaat · Développeur indépendant, web, bureau et terminal. Ouvrir mon portfolio."></a>
+
+Je développe des outils qui tournent sur ta machine. Avec **Paperforge**, tu peux modifier un PDF dans ton navigateur. Avec **Loopin**, tu connais le poids estimé de ton GIF avant même de l’exporter.
+
+<p align="center">
+  <a href="https://paperforge.wasmer.app/"><img width="49%" src="assets/paperforge.svg" alt="Essayer Paperforge, éditeur PDF local en React et TypeScript"></a>
+  <a href="https://nationalstaat.github.io/Loopin/"><img width="49%" src="assets/loopin.svg" alt="Essayer Loopin, créateur de GIF à partir de vidéos et photos en C++ et WebAssembly"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/nationalstaat/FanCtl/releases/latest"><img width="49%" src="assets/fanctl.svg" alt="Télécharger FanCtl, contrôle des ventilateurs du PC en Rust et C++"></a>
+  <a href="https://github.com/nationalstaat/chronos"><img width="49%" src="assets/chronos.svg" alt="Voir chronos, chronomètre et minuteur en C11 pour le terminal"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/nationalstaat/oramail"><img width="49%" src="assets/oramail.svg" alt="Voir Oramail, boîte mail temporaire pour Windows avec Electron"></a>
+  <a href="https://nationalstaat.github.io/Portfolio-2026/"><img width="49%" src="assets/portfolio.svg" alt="Visiter mon portfolio de sculptures interactives en WebGL"></a>
+</p>
+
+<details>
+<summary><strong>Code source et détails des six projets</strong></summary>
+
+| Projet | Fonctionnalités | Technologies |
+| --- | --- | --- |
+| [Paperforge](https://github.com/nationalstaat/paperforge) | Importer, annoter et exporter des PDF vectoriels en local. | React, TypeScript, Konva, pdf-lib, IndexedDB |
+| [Loopin](https://github.com/nationalstaat/Loopin) | Découper une vidéo, assembler des photos et estimer le poids du GIF. | React, TypeScript, C++, WebAssembly |
+| [FanCtl](https://github.com/nationalstaat/FanCtl) | Régler les ventilateurs manuellement ou selon une courbe de température. | Rust, egui, C++, NVML |
+| [chronos](https://github.com/nationalstaat/chronos) | Chronométrer une tâche, lancer un minuteur et consulter l’historique dans le terminal. | C11 |
+| [Oramail](https://github.com/nationalstaat/oramail) | Gérer plusieurs adresses temporaires sous Windows. | Electron, TypeScript, SQLite, Mail.tm |
+| [Portfolio](https://github.com/nationalstaat/Portfolio-2026) | Manipuler des sculptures de verre en temps réel. | Three.js, GLSL, Vite |
+
+</details>
+
+<img src="assets/stack.svg" width="100%" alt="Mes outils · TypeScript, React, Vite, Three.js, Electron, Rust, C, C++, WebAssembly, SQLite, Git et Linux">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
-  <img src="assets/profile-light.svg" width="100%" alt="Bandeau d’Orpheus, développeur web indépendant (nationalstaat) : des applis web et des outils pour le bureau et le terminal qui gardent vos données chez vous. Projets présentés : Paperforge, studio PDF local-first dans le navigateur ; Loopin, éditeur GIF local en React et WebAssembly ; FanCtl, contrôle des ventilateurs en Rust et C++ ; chronos, chronomètre et minuteur en C11 ; Oramail, boîte mail temporaire pour Windows ; Portfolio 2026, sculptures 3D en WebGL. Suivent l’activité GitHub des douze derniers mois, la répartition des langages et la stack.">
+  <img src="assets/profile-light.svg" width="100%" alt="Activité GitHub sur douze mois, calendrier des douze dernières semaines et répartition des langages par volume de code dans mes dépôts publics">
 </picture>
 
 <p align="center">
-  <a href="https://nationalstaat.github.io/Portfolio-2026/"><strong>Portfolio 2026 ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://paperforge.wasmer.app/">Essayer Paperforge ↗</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://nationalstaat.github.io/Loopin/">Essayer Loopin ↗</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#contact">Me contacter ↗</a>
+  <strong>Un projet en tête ?</strong>&nbsp; <a href="mailto:webdevorpheus@gmail.com">webdevorpheus@gmail.com</a>
+  &nbsp; · &nbsp; Discord <code>nationalstaat</code>
 </p>
 
-Je développe des applications web et des outils pour le bureau et le terminal, avec une règle simple : le logiciel tourne sur votre machine et vos données y restent. Dans **Paperforge**, on crée, modifie et exporte des PDF vectoriels sans qu’aucun document ne quitte le navigateur. Dans **Loopin**, on fabrique un GIF et on vérifie son poids avant de l’exporter, en local. Le reste suit la même idée, jusqu’au contrôle des ventilateurs du PC avec **FanCtl** et au chronomètre en ligne de commande **chronos**.
-
-## Projets
-
-| Projet | Ce qu’il fait | Stack | Lien |
-| --- | --- | --- | --- |
-| **[Paperforge](https://github.com/nationalstaat/paperforge)** | Studio PDF complet dans le navigateur : créer, importer, modifier et exporter des documents vectoriels, sans envoi de fichiers. | React · TypeScript · Konva · pdf-lib · IndexedDB | [Essayer ↗](https://paperforge.wasmer.app/) |
-| **[Loopin](https://github.com/nationalstaat/Loopin)** | Éditeur GIF local : découper une vidéo ou assembler des photos, contrôler le poids avant l’export. | React · TypeScript · C++ · WebAssembly · Vite | [Essayer ↗](https://nationalstaat.github.io/Loopin/) |
-| **[FanCtl](https://github.com/nationalstaat/FanCtl)** | Pilote les ventilateurs du PC sous Windows et Linux : mode auto, manuel ou courbe sur mesure. | Rust · egui · C++ · Super I/O · NVML · hwmon | [Télécharger ↗](https://github.com/nationalstaat/FanCtl/releases/latest) |
-| **[chronos](https://github.com/nationalstaat/chronos)** | Chronomètre, minuteur et historique dans le terminal : un seul binaire C11, zéro dépendance, moins de 100 Ko. | C11 · TUI · Windows · Linux · macOS | [Voir le dépôt ↗](https://github.com/nationalstaat/chronos) |
-| **[Oramail](https://github.com/nationalstaat/oramail)** | Boîte de réception temporaire pour Windows, appuyée sur Mail.tm, avec thèmes et comptes multiples. | Electron · TypeScript · SQLite · Mail.tm | [Voir le dépôt ↗](https://github.com/nationalstaat/oramail) |
-| **[Portfolio 2026](https://github.com/nationalstaat/Portfolio-2026)** | Vitrine personnelle en français : sculptures de verre interactives rendues en shaders. | Vite · Three.js · GLSL | [Visiter ↗](https://nationalstaat.github.io/Portfolio-2026/) |
-
-## Comment je travaille
-
-- **Local-first** — les documents, les médias et les réglages restent sur votre machine ; quand un traitement peut se faire dans l’onglet, il s’y fait.
-- **Open source** — le code des six projets est public ; Paperforge et Loopin sont sous licence MIT et se lisent comme des applications complètes, pas des démos.
-- **Du navigateur au métal** — TypeScript et Vite pour le web, C, C++ et Rust quand il faut parler directement au matériel ou tenir dans un binaire minuscule.
-
-## Stack
-
-| | |
-| --- | --- |
-| **Web** | TypeScript · React · Next.js · Vite · Tailwind CSS · Konva · Three.js · GLSL · Node.js · Express |
-| **Données** | PostgreSQL · SQLite · IndexedDB (Dexie) · pdf-lib |
-| **Bureau & natif** | Electron · Rust · egui · C11 · C++ · WebAssembly · Python · PySide6 |
-| **Outils** | Git · GitHub Actions · Linux · Windows · Bash |
-
-## Activité
-
-Le bloc « Activité GitHub » du bandeau (contributions des douze derniers mois, dépôts publics, langages) est généré à partir de l’API GraphQL et **remis à jour toutes les heures** par GitHub Actions. Le script [`scripts/build-profile.mjs`](scripts/build-profile.mjs) lit les statistiques, compose les deux variantes du bandeau et les publie dans `assets/` ; tout le texte du bandeau est vectorisé en tracés, aucune police externe n’est nécessaire pour l’afficher.
-
-## Contact
-
-Un projet en tête, une question ou une idée de collaboration ? Écrivez-moi à **[webdevorpheus@gmail.com](mailto:webdevorpheus@gmail.com)** ou retrouvez-moi sur Discord sous le pseudo **`nationalstaat`**.
-
-<p align="center"><sub>Conçu et codé en France · bandeau généré avec Node.js, fontkit et 22 logos open source</sub></p>
+<p align="center"><sub>Conçu en France &nbsp;·&nbsp; <a href="scripts/build-profile.mjs">Générateur du profil</a> &nbsp;·&nbsp; <a href=".github/workflows/update-stats.yml">Statistiques synchronisées chaque heure</a></sub></p>

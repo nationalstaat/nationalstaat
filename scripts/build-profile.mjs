@@ -2,9 +2,7 @@
 /**
  * scripts/build-profile.mjs
  * ------------------------------------------------------------------
- * Génère le bandeau du profil GitHub, en clair et en sombre :
- *   assets/profile-light.svg
- *   assets/profile-dark.svg
+ * Génère les illustrations animées et le bilan du profil GitHub.
  *
  * Les statistiques (contributions, dépôts, langages) viennent de
  * l'API GraphQL de GitHub quand un jeton est disponible ; sinon le
@@ -16,7 +14,8 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildPoster } from './lib/poster.mjs';
+import { hero, activity, stack } from './lib/poster.mjs';
+import { projects } from './lib/projects.mjs';
 
 const SCRIPTS = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(SCRIPTS, '..');
@@ -105,7 +104,8 @@ function readCache() {
 async function resolveStats() {
   const cached = readCache();
   if (OFFLINE) {
-    if (!cached) throw new Error('Aucun instantané scripts/stats.json : relancez sans --offline avec un jeton GitHub.');
+    if (!cached)
+      throw new Error('Aucun instantané scripts/stats.json : relancez sans --offline avec un jeton GitHub.');
     return { stats: cached, fresh: false };
   }
   if (!TOKEN) {
@@ -117,7 +117,7 @@ async function resolveStats() {
   }
   try {
     const stats = await fetchStats();
-    return { stats, fresh: true };
+    return { stats, fresh: true, cached };
   } catch (err) {
     console.warn(`Récupération des statistiques impossible (${err.message}).`);
     if (cached) {
@@ -136,17 +136,25 @@ function validate(stats) {
 }
 
 async function main() {
-  const { stats: raw, fresh } = await resolveStats();
+  const { stats: raw, fresh, cached } = await resolveStats();
   const stats = validate(raw);
-  if (fresh) writeFileSync(STATS_FILE, `${JSON.stringify(stats, null, 1)}\n`);
 
+  const images = [
+    ['hero', hero()],
+    ...projects(),
+    ['stack', stack()],
+    ['profile-light', activity(stats, false)],
+    ['profile-dark', activity(stats, true)],
+  ];
   mkdirSync(join(ROOT, 'assets'), { recursive: true });
-  for (const theme of ['light', 'dark']) {
-    const svg = buildPoster(theme, stats);
-    writeFileSync(join(ROOT, 'assets', `profile-${theme}.svg`), svg);
+  for (const [name, svg] of images) {
+    writeFileSync(join(ROOT, 'assets', `${name}.svg`), svg);
+  }
+  if (fresh && JSON.stringify({ ...cached, updatedAt: null }) !== JSON.stringify({ ...stats, updatedAt: null })) {
+    writeFileSync(STATS_FILE, `${JSON.stringify(stats, null, 1)}\n`);
   }
   console.log(
-    `Bandeau généré (${fresh ? 'stats fraîches' : 'instantané local'}) : ${stats.contributions} contributions, ${stats.repos} dépôts, ${stats.languageCount} langages.`,
+    `Profil généré (${fresh ? 'stats fraîches' : 'instantané local'}) : ${stats.contributions} contributions, ${stats.repos} dépôts, ${stats.languageCount} langages.`,
   );
 }
 

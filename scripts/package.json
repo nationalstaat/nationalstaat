@@ -2,13 +2,14 @@
   "name": "nationalstaat-profile",
   "private": true,
   "version": "2.0.0",
-  "description": "Génère le bandeau SVG du profil GitHub (clair + sombre) à partir des statistiques GitHub.",
+  "description": "Génère les illustrations animées et le bilan du profil GitHub à partir des statistiques GitHub.",
   "type": "module",
   "scripts": {
     "build": "node build-profile.mjs",
     "build:offline": "node build-profile.mjs --offline"
   },
   "dependencies": {
-    "fontkit": "^3.1.1"
+    "fontkit": "^3.1.1",
+    "pngjs": "^7.0.0"
   }
 }
