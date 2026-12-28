@@ -49,7 +49,7 @@
 <line x1="64" y1="476" x2="1136" y2="476" stroke="rgba(255,255,255,0.1)"/>
 
 <!-- live footer -->
-<text x="66" y="500" fill="#E08A6C" font-family="Consolas, 'SF Mono', ui-monospace, 'Cascadia Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.5">MIS À JOUR LE 28 DÉC. 2026 À 01:52 · ACTUALISATION HORAIRE</text>
+<text x="66" y="500" fill="#E08A6C" font-family="Consolas, 'SF Mono', ui-monospace, 'Cascadia Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.5">MIS À JOUR LE 28 DÉC. 2026 À 01:55 · ACTUALISATION HORAIRE</text>
 <text x="1134" y="500" fill="#8F887B" font-family="Consolas, 'SF Mono', ui-monospace, 'Cascadia Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10.5" font-weight="700" text-anchor="end" letter-spacing="1.5">7 DÉPÔTS PUBLICS · 13 LANGAGES</text>
 
 <rect x="0" y="0" width="1200" height="528" rx="32" filter="url(#stGrain)" opacity="0.05"/>
