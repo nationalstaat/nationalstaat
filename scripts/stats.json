@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-28T22:28:28.855Z",
+ "updatedAt": "2026-12-29T02:40:06.925Z",
  "contributions": 74,
  "commits": 66,
  "prs": 0,
  "issues": 0,
  "reviews": 0,
  "repos": 7,
- "languageCount": 14,
+ "languageCount": 13,
  "languages": [
   {
    "name": "TypeScript",
@@ -19,14 +19,14 @@
    "size": 172202
   },
   {
-   "name": "JavaScript",
-   "color": "#f1e05a",
-   "size": 117883
-  },
-  {
    "name": "C++",
    "color": "#f34b7d",
    "size": 74753
+  },
+  {
+   "name": "JavaScript",
+   "color": "#f1e05a",
+   "size": 72076
   },
   {
    "name": "CSS",
@@ -57,11 +57,6 @@
    "name": "GLSL",
    "color": "#5686a5",
    "size": 2249
-  },
-  {
-   "name": "Python",
-   "color": "#3572A5",
-   "size": 1702
   },
   {
    "name": "Shell",
@@ -1753,6 +1748,10 @@
     {
      "date": "2026-12-28",
      "count": 4
+    },
+    {
+     "date": "2026-12-29",
+     "count": 0
     }
    ]
   }
